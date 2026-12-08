@@ -1,0 +1,13 @@
+target/
+.idea/
+.vscode/
+node_modules/
+*.iml
+.DS_Store
+cp.txt
+saved_reports/
+LiftManagerData/
+*.log
+**/serviceAccountKey.json
+**/serviceAccount*.json
+.env

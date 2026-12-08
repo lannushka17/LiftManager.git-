@@ -1,0 +1,10 @@
+{
+  "name": "liftmanager-firestore-migrate",
+  "version": "1.0.0",
+  "description": "One-time migration: JSON (Gist) → Firestore",
+  "main": "migrate-to-firestore.js",
+  "type": "module",
+  "dependencies": {
+    "firebase-admin": "^13.7.0"
+  }
+}

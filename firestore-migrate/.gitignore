@@ -1,0 +1,3 @@
+../src/main/java/serviceAccountKey.json
+*.json
+!package.json
